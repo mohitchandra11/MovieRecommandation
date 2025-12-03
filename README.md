@@ -2,7 +2,7 @@
 
 CineMatch is a sophisticated movie recommendation engine that combines Bollywood, South Indian, and International cinema. It uses Content-Based Filtering (Cosine Similarity) to suggest movies based on genres and origin.
 
-![CineMatch UI](https://via.placeholder.com/800x400?text=CineMatch+UI+Preview)
+
 
 ## 🚀 Features
 -   **Hybrid Database**: Integrates MovieLens, Bollywood, and South Indian movie datasets.
@@ -26,7 +26,7 @@ CineMatch is a sophisticated movie recommendation engine that combines Bollywood
 ### Local Setup
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/cinematch.git
+    git clone https://github.com/mohitchandra11/cinematch.git
     cd cinematch
     ```
 
