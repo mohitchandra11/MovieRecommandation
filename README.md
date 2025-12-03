@@ -26,7 +26,7 @@ CineMatch is a sophisticated movie recommendation engine that combines Bollywood
 ### Local Setup
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/mohitchandra11/movieRecommandation.git
+    git clone https://github.com/mohitchandra11/movieRecommendation.git
     cd movieRecommandation
     ```
 
